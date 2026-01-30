@@ -1,0 +1,32 @@
+*{
+ padding: 0;
+ margin: 0;
+  font-size: 40px;
+}
+
+.box-one {
+  border: 30px solid rgb(0, 119, 255);
+  background-color: blueviolet;
+  padding: 20px;
+   height: 100px;
+  width: 100px;
+  margin: 60px;
+}
+
+.box-two {
+  border: 30px solid rgb(255, 27, 20);
+  background-color: blue;
+  padding: 10px;
+  height: 100px;
+  width: 100px;
+  margin: 70px;
+}
+
+.box-three {
+  background-color: rgb(255, 0, 140);
+  padding: 10px;
+  height: 100px;
+  width: 100px;
+  border: 30px solid rgb(234, 114, 250);
+  margin: 70px;
+}
